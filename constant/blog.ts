@@ -49,7 +49,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: "Next.js is a framework that make it easy to build full-stack application. It provides file-based routing, server components, and more.",
     category: ["tech", "nextjs"],
     date: "February 7, 2026",
-    author: "Rigel Recurerdo"
+    author: "kirvie pogoy"
   },
   {
     id: "2",
@@ -59,7 +59,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
     category: ["tech", "reactjs"],
     date: "February 7, 2026",
-    author: "Jinky Aguillar"
+    author: "justine mirafuentes"
   },
   {
     id: "3",
@@ -69,7 +69,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
     category: ["tech", "design"],
     date: "February 7, 2026",
-    author: "Angela Canas"
+    author: "mate"
   },
   {
     id: "4",
@@ -79,6 +79,6 @@ export const BLOG_POSTS: BlogPost[] = [
     content: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
     category: ["life"],
     date: "February 7, 2026",
-    author: "Rey Inoc"
+    author: "ako"
   },
 ];
